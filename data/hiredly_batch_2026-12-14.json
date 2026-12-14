@@ -1,0 +1,46 @@
+{
+  "source_search_url": "https://my.hiredly.com/ai-engineer-jobs/full-time?state=selangor&state=kuala-lumpur&experience=3",
+  "captured_date": "2026-12-14",
+  "extracted_jds": [
+    {
+      "title": "AI Engineer",
+      "company": "Hiredly X",
+      "salary": "RM 6000 - RM 7000",
+      "location": "Kuala Lumpur",
+      "url": "https://my.hiredly.com/jobs/jobs-malaysia-hiredly-x-job-ai-engineer-0",
+      "full_jd_text": "Job Description\nThe Opportunity\nAre you passionate about harnessing the power of AI and data to drive innovative financial solutions? Do you thrive in a fast-paced, technology-driven environment? As we scale our operations, we are looking for a visionary AI Engineer who is eager to shape the future of financial services. Our early work with agentic AI has been successful, and we are now building the infrastructure required to scale our AI capabilities across the business. You will be responsible for developing our AI ecosystem, taking existing workflows and re-engineering them into production-grade, reliable, and efficient systems. This role requires a high degree of vibe coding leverage.\n\nKey Responsibilities\n- System Development: Architect, develop, and deploy scalable AI-powered applications and agentic systems using Python.\n- Production Engineering & MLOps: Transition successful AI pilots from proof-of-concept to production by re-engineering for high performance, reliability, and scalability.\n- LLM Integration, Evaluation & Cost Management: Work with APIs from leading language models (OpenAI, Gemini, Claude). Systematically evaluate models while actively managing API costs and performance.\n- Prompt & Context Engineering: Design, test, and refine complex prompts and context-management strategies.\n- Security & Data Governance: Implement and oversee best practices for the secure and compliant handling of sensitive data within all AI systems and third-party API interactions.\n- Process Automation: Design and implement intelligent automation for business processes, with an eye towards leveraging modern platforms like n8n.\n- System Maintenance & LLM Observability: Track token usage, latency, accuracy, and costs.\n\nRequirements\n- Python proficiency, LLM frameworks (LangChain, LangGraph), Prompt Engineering, API Integration (OpenAI, Gemini, Claude), Software Engineering Foundation (APIs, system design, cloud infrastructure).\nBonus Points: n8n/Zapier/Make, cloud platforms (GCP/AWS/Azure), MCP, RAG, FinTech industry experience, portfolio of relevant AI projects on GitHub."
+    },
+    {
+      "title": "Regional AI Engineer",
+      "company": "ZUS COFFEE",
+      "salary": "Undisclosed",
+      "location": "Malaysia, Selangor",
+      "url": "https://my.hiredly.com/jobs/jobs-malaysia-zus-coffee-job-regional-ai-engineer",
+      "full_jd_text": "Job Description\nAI Solution Development: Design, develop, and maintain AI-powered solutions to support business operations across regional markets. Build AI applications using LLMs, AI APIs, AI agents, RAG, document understanding and information extraction, AI-powered classification and routing, summarization and decision-support tools.\nLLM & AI Integration: Integrate OpenAI, Claude, Gemini via APIs and SDKs. Build and maintain prompt templates, structured outputs, tool calling, function calling, and AI workflows connected via REST APIs, webhooks, and automation platforms.\nAI Automation: Combine AI capabilities with automation platforms such as n8n and Lark. Build AI-assisted workflows that understand information, make structured decisions, and trigger downstream actions.\nAI Operations & Maintenance: Monitor model responses, prompt failures, API errors, latency, token usage, data quality; establish AI evaluation, testing, and quality-control mechanisms.\nAI Governance & Security: Data privacy, access control, responsible AI usage, human review or approval mechanisms where required.\n\nQualifications\n- 1-3 years of experience in software development, AI engineering, automation engineering, or related technical role.\n- Hands-on experience building applications using LLMs or AI APIs (OpenAI, Claude, Gemini).\n- Understanding of Prompt engineering, Structured outputs, Function/tool calling, Context windows, Token usage, Embeddings, RAG, AI Agents.\n- Programming: Basic to intermediate Python or JavaScript/TypeScript, REST APIs, JSON, webhooks, basic to intermediate SQL, Git/GitHub."
+    },
+    {
+      "title": "AI Engineer",
+      "company": "SuDu AI",
+      "salary": "Undisclosed",
+      "location": "Sri Petaling, Kuala Lumpur",
+      "url": "https://my.hiredly.com/jobs/jobs-malaysia-sudu-ai-job-ai-engineer",
+      "full_jd_text": "Job Description\nAI Engineer - Agentic AI & Autonomous Systems\nDon't just build AI that answers questions. Build AI that runs businesses. Kuala Lumpur, Malaysia | Full-time.\nSuDu AI combines ERP, WMS and MES with autonomous AI agents.\n\nWhat You'll Do\n- Agentic AI Development: Build production-grade autonomous AI agents using LangChain, LangGraph and Deep Agents.\n- Loop Engineering: Engineer reasoning, planning, execution, reflection, self-correction and task termination mechanisms.\n- Harness Engineering: Develop agent harnesses, custom middleware, dynamic skill loading, tool management and execution guardrails.\n- Always-on Agents: Persistent agents with heartbeat mechanisms, event-driven triggers, task scheduling and autonomous execution.\n- Context & Memory Engineering, Tool Engineering (structured tools, MCP integrations, controlled API execution), Durable Execution, AI Optimisation, Agent Evaluation (automated evaluations and regression testing).\n\nWhat We're Looking For\n- Strong proficiency in Python and asynchronous programming.\n- Hands-on experience with LangChain and LangGraph.\n- Strong understanding of LLMs, tool calling and structured outputs.\n- Knowledge of Loop Engineering, Harness Engineering and Context Engineering.\n- Strong software engineering, system design and debugging skills.\nWe value what you can build, how you think and how fast you learn more than your years of experience.\nBonus Points: Autonomous AI agents, MCP, Agent Skills, LangSmith, Redis, PostgreSQL, Docker, personal AI projects or open-source contributions."
+    },
+    {
+      "title": "Shopfloor System, AI Engineer",
+      "company": "Celestica Gbs Malaysia Sdn. Bhd.",
+      "salary": "Undisclosed",
+      "location": "Johor Bahru, Johor / Kuala Lumpur",
+      "url": "https://my.hiredly.com/jobs/jobs-malaysia-celestica-gbs-malaysia-sdn-bhd-job-shopfloor-system-ai-engineer",
+      "full_jd_text": "Job Description\nReq ID: 142488\nRemote Position: No\nCountry: Malaysia\nState/Province: Johor\nCity: Johor Bahru\nSummary: The Associate Engineer, Manufacturing Process is responsible for designing, developing, deploying and optimizing processes for manufacturing to achieve quality cost and delivery goals.\n- Establish and maintain routings for manufacturing processes in Shop Floor system & SAP system.\n- Validate workmanship standards for manufacturing.\n- Typical Experience: 3 years experience in shop floor control system + database concept, SAP basic knowledge, MS Office Excel."
+    },
+    {
+      "title": "Lead AI Engineer",
+      "company": "Mastercard",
+      "salary": "Undisclosed",
+      "location": "Kuala Lumpur, Malaysia",
+      "url": "https://my.hiredly.com/jobs/jobs-malaysia-mastercard-job-lead-ai-engineer",
+      "full_jd_text": "Job Description\nLead AI Engineer\nMastercard is seeking a Lead AI Engineer to deliver enterprise Model Context Protocol (MCP) at scale and self-hosted open weight AI models.\n- Build enterprise MCP security gateway, registry, identity/OAuth patterns.\n- Build and operate self-hosted open weight model serving and scaling inference.\n- Solid MLOps experience: CI/CD, infrastructure-as-code, containers, AWS/Azure/GCP, Databricks.\n- Practical experience with model evaluation, fine-tuning, and enterprise AI governance."
+    }
+  ]
+}

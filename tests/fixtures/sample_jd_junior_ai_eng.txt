@@ -1,0 +1,19 @@
+Company: Global Advisory & Tech Malaysia
+Role: Junior Applied AI Engineer
+Location: Petaling Jaya, Selangor (Hybrid)
+
+About the Role
+Join our Applied AI Delivery team in PJ to build LLM-powered internal assistants, FastAPI microservices, and automated intelligence pipelines for enterprise banking and financial services clients.
+
+Key Responsibilities
+- Develop Python and FastAPI backend services integrating Gemini / OpenAI APIs with structured outputs and Pydantic validation.
+- Build agentic workflows, tool-calling pipelines, and evaluation suites to prevent hallucinations in financial document processing.
+- Prototype clean web/desktop interfaces (React, Electron, or lightweight dashboards) for internal business users.
+
+Requirements
+- Practical experience building applications with Python, FastAPI, REST APIs, and JavaScript.
+- Experience designing prompt pipelines, structured parsing, and automated workflow orchestration.
+- Quantitative degree (Actuarial Science, Computer Science, Mathematics, or Engineering).
+
+Nice to Have
+- Experience with SQL, Power BI, Docker, or vector databases for RAG pipelines.

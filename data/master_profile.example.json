@@ -1,0 +1,195 @@
+{
+  "schema_version": "3.0",
+  "candidate": {
+    "full_name": "Muhammad Izraf Zuhdi Zulkepli",
+    "short_name": "Muhammad Izraf Zuhdi",
+    "location": "Kuala Lumpur, Malaysia",
+    "address_short": "Kuala Lumpur, Malaysia",
+    "phone": "+60-XX-XXXXXXX",
+    "email": "your-email@example.com",
+    "linkedin": "linkedin.com/in/izrafzuhdi",
+    "github": "github.com/izrafz-ai",
+    "availability": "Immediate"
+  },
+  "guardrail_rules": {
+    "forbidden_skills": [
+      "sql",
+      "postgresql",
+      "mysql",
+      "tsql",
+      "pl/sql",
+      "snowflake",
+      "bigquery",
+      "power bi",
+      "powerbi",
+      "tableau",
+      "sap fico",
+      "pytorch",
+      "tensorflow",
+      "kubernetes",
+      "spark",
+      "airflow",
+      "dbt"
+    ],
+    "forbidden_fabricated_claims": [
+      "oct 2026",
+      "jun 2026",
+      "14 tables",
+      "14 operational tables",
+      "14 local operational",
+      "12 financial tables",
+      "520 corporate",
+      "520 commercial",
+      "1,250 monthly",
+      "rm 12 million",
+      "rm12m",
+      "160 corporate",
+      "85 commercial",
+      "550 retail",
+      "550 product",
+      "1,500 daily api",
+      "1,400 fragmented",
+      "1,400 loan"
+    ],
+    "required_employment_dates": {
+      "CapBay_Executive": "Sep 2023 - May 2026",
+      "CapBay_Intern": "Apr 2023 - Aug 2023"
+    },
+    "allowed_verified_metrics": [
+      "4–6 hour",
+      "4-6 hour",
+      "15–60 minute",
+      "15-60 minute",
+      "80%",
+      "~80%",
+      "4 operational databases",
+      "3 years",
+      "nearly 3 years",
+      "v2.2",
+      "v3.0",
+      "v4.60",
+      "v6"
+    ]
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Science (Hons.) in Actuarial Science",
+      "institution": "Universiti Teknologi MARA (UiTM)",
+      "location": "Shah Alam, Malaysia",
+      "dates": "Mar 2021 - Mar 2023",
+      "highlights": "Coursework: Statistical Modeling, Financial Mathematics, Probability Theory, Risk Analysis, Quantitative Methods."
+    },
+    {
+      "degree": "Diploma in Actuarial Science",
+      "institution": "Universiti Teknologi MARA (UiTM)",
+      "location": "Tapah, Malaysia",
+      "dates": "Jul 2018 - Feb 2021",
+      "highlights": ""
+    }
+  ],
+  "languages": [
+    "Bahasa Malaysia (Native Proficiency)",
+    "English (Professional Working Proficiency)"
+  ],
+  "verified_experience": [
+    {
+      "id": "capbay_exec",
+      "title": "Credit Data Executive",
+      "company": "CapBay",
+      "location": "Kuala Lumpur, Malaysia",
+      "dates": "Sep 2023 - May 2026",
+      "verified_facts": [
+        "Architected an end-to-end P2P disbursement and Investment Memo automation pipeline using Google Apps Script and JavaScript across Gmail, Sheets, Docs, and Drive, cutting a 4–6 hour manual workflow to 15–60 minutes.",
+        "Engineered automated email/attachment intake, dynamic text parsing, date/ID normalization, duplicate prevention, and audit logging, reducing manual operational errors by ~80%.",
+        "Built automated synchronization across 4 operational databases feeding the master production database alongside a consolidation pipeline for term loan records.",
+        "Evaluated SME and corporate counterparties via CTOS, CCRIS, SSM filings, and audited financial statements to flag financial anomalies and support credit risk and KYC due diligence.",
+        "Executed end-to-end control testing, cross-database reconciliation, and anomaly monitoring across daily disbursement and settlement workflows using Jira and internal credit portals."
+      ]
+    },
+    {
+      "id": "capbay_intern",
+      "title": "Credit Risk & Operations Intern",
+      "company": "CapBay",
+      "location": "Kuala Lumpur, Malaysia",
+      "dates": "Apr 2023 - Aug 2023",
+      "verified_facts": [
+        "Analyzed SME financial statements, CTOS, CCRIS, and SSM filings to support corporate credit assessments and flag financial discrepancies.",
+        "Supported KYC due diligence, client onboarding verification, and credit operations documentation across commercial loan applications."
+      ]
+    }
+  ],
+  "verified_projects": [
+    {
+      "id": "work_applicator",
+      "title": "Work Applicator v3.0 — Guardrailed LLM Application Pipeline",
+      "stack": "Python, Gemini API, Pydantic, Playwright, Google Sheets API",
+      "dates": "Dec 2026",
+      "bullets": [
+        "Engineered an LLM-powered job application workflow using Python, Gemini structured JSON outputs, and Pydantic schemas to extract JDs, score role fit, and tailor CVs strictly from a verified knowledge base.",
+        "Implemented a deterministic zero-hallucination guardrail validator with automatic self-correction retries, headless Chrome ATS PDF rendering, and Google Sheets upsert tracking."
+      ]
+    },
+    {
+      "id": "job_hunting_engine",
+      "title": "Job Hunting Engine (v2.2) — Automated JD Parsing & Document Pipeline",
+      "stack": "Google Apps Script, JavaScript, Google Workspace APIs",
+      "dates": "Oct 2026 - Nov 2026",
+      "bullets": [
+        "Built an automated resume and cover letter tailoring engine in Google Sheets and Apps Script to parse job descriptions and recruiter emails, score ATS keyword alignment, and flag missing terms.",
+        "Automated one-click generation and Google Drive export of tailored Word (.docx) and PDF application packages paired with an application tracking hub."
+      ]
+    },
+    {
+      "id": "vantage_app",
+      "title": "Live Market & Economic Calendar Engine (vantage_app.py)",
+      "stack": "Python, FastAPI, REST APIs, MT5 API",
+      "dates": "Oct 2026",
+      "bullets": [
+        "Developed a Python and FastAPI web application ingesting live MT5 market feeds (XAUUSD, USOUSD, volatility indices) alongside automated ForexFactory economic calendar parsing.",
+        "Implemented real-time structured rule evaluation and market-structure analysis pipelines to automate intraday monitoring and signal alerts."
+      ]
+    },
+    {
+      "id": "desktop_tools",
+      "title": "Desktop Productivity & Operational Tools",
+      "stack": "React, Vite, Electron, Python (Tkinter), Google Apps Script",
+      "dates": "Jan 2026 - Oct 2026",
+      "bullets": [
+        "Packaged a cross-platform desktop task manager with React, Vite, and Electron (Azleen's Work Organizer), alongside a standalone Python HUD pre-trade checklist app (TradingGuardian).",
+        "Built an automated Google Sheets logistics and executive KPI dashboard and published an interactive turn-based math strategy game (Spreadsheet Kingdom) on Gumroad."
+      ]
+    }
+  ],
+  "tracks": {
+    "1. AI Automation & Workflow Engineer": {
+      "headline": "AI Automation & Workflow Engineer  |  Python, JavaScript, Workspace APIs & LLM Workflows",
+      "summary": "Automation and workflow builder holding a BSc (Hons.) in Actuarial Science with nearly 3 years of experience in financial services operations at CapBay. Engineered production JavaScript and Google Apps Script pipelines across Gmail, Sheets, Docs, and Drive that cut a 4–6 hour disbursement workflow down to 15–60 minutes and reduced manual errors by ~80%. Focused on building reliable LLM-assisted automation systems, Python/FastAPI tools, and intelligent operational workflows.",
+      "skills": [
+        "AI & Workflow Automation: Generative AI Workflows, Prompt Engineering, Structured Data Parsing, Document Automation, Audit Logging, Exception Handling, Duplicate Prevention",
+        "Languages & APIs: Python, FastAPI, JavaScript, Google Apps Script, REST APIs, JSON, Google Workspace APIs (Gmail, Sheets, Docs, Drive), Web Data Parsing",
+        "App Development & Tools: React, Vite, Electron, Tkinter, VS Code, Jira, Gemini, Claude, OpenAI Codex, Excel, Google Analytics",
+        "Domain & Operations: Financial Services & Fintech Operations, P2P Lending Disbursements, Credit & KYC Due Diligence (CTOS, CCRIS, SSM), Control Testing"
+      ],
+      "default_project_ids": [
+        "work_applicator",
+        "job_hunting_engine",
+        "vantage_app"
+      ]
+    },
+    "2. Applied AI & Junior AI Engineer": {
+      "headline": "Applied AI & Automation Engineer  |  Python, FastAPI, JavaScript & LLM Applications",
+      "summary": "Applied AI builder and automation developer holding a BSc (Hons.) in Actuarial Science with nearly 3 years of fintech operations experience at CapBay. Built production JavaScript/Apps Script automation systems reducing a 4–6 hour workflow to 15–60 minutes (~80% error reduction) alongside hands-on Python/FastAPI, React/Electron, and AI-assisted applications. Focused on shipping structured LLM pipelines, tool-calling workflows, and production business software.",
+      "skills": [
+        "Applied AI & LLMs: Generative AI Workflows, Prompt Engineering, Structured Text Parsing, AI-Assisted Development (Gemini, Claude, OpenAI Codex), Agentic Workflow Design",
+        "Programming & APIs: Python, FastAPI, JavaScript, Google Apps Script, REST APIs, JSON, Web Data Parsing, Tkinter, React, Vite, Electron",
+        "Systems & Reliability: End-to-End Pipeline Automation, Duplicate Prevention, Schema/ID Normalization, Exception Handling, Audit Logging, Control Testing",
+        "Quantitative & Domain: Actuarial Science (Statistical Modeling, Probability, Financial Mathematics), Fintech Credit Operations, Risk & KYC Due Diligence, Algorithmic Indicator Scripting (MQL5, Pine Script)"
+      ],
+      "default_project_ids": [
+        "work_applicator",
+        "vantage_app",
+        "job_hunting_engine"
+      ]
+    }
+  }
+}

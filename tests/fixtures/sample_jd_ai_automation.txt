@@ -1,0 +1,18 @@
+Company: Regional FinTech Hub KL
+Role: AI Automation & Workflow Engineer
+Location: Kuala Lumpur, Malaysia (Hybrid)
+
+About the Role
+We are looking for a hands-on AI Automation & Workflow Engineer to streamline internal financial operations, client onboarding, and document processing workflows across our Kuala Lumpur hub.
+
+Key Responsibilities
+- Design and ship end-to-end workflow automations connecting Gmail, Google Workspace, internal REST APIs, and LLM agents.
+- Build reliable document automation and structured data parsing pipelines with audit logging, duplicate prevention, and exception handling.
+- Collaborate with credit operations and compliance teams to turn repetitive 4-hour manual processes into fast, maintainable Python and JavaScript workflows.
+- Implement prompt engineering and structured JSON outputs with clear quality guardrails.
+
+Requirements
+- Hands-on experience with Python, JavaScript, REST APIs, JSON, and automation scripting (Google Apps Script, FastAPI, or n8n).
+- Proven track record automating real business or fintech workflows with measurable turnaround and error-rate improvements.
+- Strong analytical foundation and familiarity with financial services, KYC, or credit operations is a strong plus.
+- Experience with Generative AI workflows (Gemini, Claude, or OpenAI APIs).

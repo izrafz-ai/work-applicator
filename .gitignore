@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+
+# Secrets & personal local data (kept private; sanitized *.example.json committed instead)
+.env
+*.json.secret
+service_account*.json
+.chrome_profile/
+data/master_profile.json
+data/qa_profile.json
+
+# Generated applications & temporary exports
+output/
+*.log
+.DS_Store

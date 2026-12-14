@@ -1,0 +1,8 @@
+# Core Phase 1 pipeline (fast install ~2 MB)
+google-genai>=1.0.0
+pydantic>=2.6.0,<2.13.0
+python-dotenv>=1.0.0
+jinja2>=3.1.0
+httpx>=0.27.0
+beautifulsoup4>=4.12.0
+pytest>=8.0.0

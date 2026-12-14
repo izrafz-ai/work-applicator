@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>{{ candidate.full_name }} — CV</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 8.5mm 11mm;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 8.3pt;
+      line-height: 1.26;
+      color: #111827;
+      background: #ffffff;
+    }
+    .header {
+      text-align: center;
+      padding-bottom: 5px;
+      border-bottom: 1.5px solid #1e3a5f;
+      margin-bottom: 6px;
+    }
+    .name {
+      font-size: 15pt;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      color: #0f172a;
+      text-transform: uppercase;
+    }
+    .headline {
+      font-size: 9pt;
+      font-weight: 600;
+      color: #1e3a5f;
+      margin-top: 1.5px;
+    }
+    .contact {
+      font-size: 8pt;
+      color: #374151;
+      margin-top: 2px;
+    }
+    h2 {
+      font-size: 8.9pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.55px;
+      color: #1e3a5f;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 1.5px;
+      margin-top: 6.5px;
+      margin-bottom: 3.5px;
+    }
+    .summary {
+      text-align: left;
+      color: #1f2937;
+    }
+    .skills-list {
+      list-style: none;
+    }
+    .skills-list li {
+      margin-bottom: 1.5px;
+    }
+    .skill-cat {
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .entry {
+      margin-bottom: 5px;
+    }
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 1px;
+    }
+    .entry-title {
+      font-weight: 700;
+      color: #0f172a;
+      font-size: 8.5pt;
+    }
+    .entry-meta {
+      font-size: 7.9pt;
+      color: #4b5563;
+      white-space: nowrap;
+    }
+    .entry-sub {
+      font-size: 7.9pt;
+      color: #374151;
+      font-style: italic;
+      margin-bottom: 1px;
+    }
+    ul.bullets {
+      padding-left: 14px;
+    }
+    ul.bullets li {
+      margin-bottom: 1.4px;
+      color: #1f2937;
+    }
+    .edu-item {
+      margin-bottom: 2.5px;
+    }
+    .edu-highlights {
+      font-size: 7.9pt;
+      color: #374151;
+      margin-top: 0.5px;
+    }
+    .languages {
+      font-size: 8pt;
+      color: #1f2937;
+      margin-top: 2px;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="name">{{ candidate.full_name }}</div>
+    <div class="headline">{{ cv.headline }}</div>
+    <div class="contact">
+      {{ candidate.location }} &nbsp;|&nbsp; {{ candidate.phone }} &nbsp;|&nbsp; {{ candidate.email }} &nbsp;|&nbsp; {{ candidate.linkedin }}{% if candidate.github %} &nbsp;|&nbsp; {{ candidate.github }}{% endif %}
+    </div>
+  </header>
+
+  <section>
+    <h2>Professional Summary</h2>
+    <p class="summary">{{ cv.summary }}</p>
+  </section>
+
+  <section>
+    <h2>Technical &amp; Automation Skills</h2>
+    <ul class="skills-list">
+      {% for line in cv.skills %}
+        {% if ':' in line %}
+          {% set parts = line.split(':', 1) %}
+          <li><span class="skill-cat">{{ parts[0] }}:</span>{{ parts[1] }}</li>
+        {% else %}
+          <li>{{ line }}</li>
+        {% endif %}
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section>
+    <h2>Professional Experience</h2>
+    {% for exp in cv.experience %}
+    <div class="entry">
+      <div class="entry-header">
+        <div class="entry-title">{{ exp.title }} — {{ exp.company }}</div>
+        <div class="entry-meta">{{ exp.location }} | {{ exp.dates }}</div>
+      </div>
+      <ul class="bullets">
+        {% for bullet in exp.bullets %}
+        <li>{{ bullet }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </section>
+
+  <section>
+    <h2>Selected AI &amp; Automation Projects</h2>
+    {% for proj in cv.projects %}
+    <div class="entry">
+      <div class="entry-header">
+        <div class="entry-title">{{ proj.title }}</div>
+        {% if proj.dates %}<div class="entry-meta">{{ proj.dates }}</div>{% endif %}
+      </div>
+      <div class="entry-sub">Stack: {{ proj.stack }}</div>
+      <ul class="bullets">
+        {% for bullet in proj.bullets %}
+        <li>{{ bullet }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </section>
+
+  <section>
+    <h2>Education &amp; Languages</h2>
+    {% for edu in education %}
+    <div class="edu-item">
+      <div class="entry-header">
+        <div class="entry-title">{{ edu.degree }} — {{ edu.institution }}</div>
+        <div class="entry-meta">{{ edu.location }} | {{ edu.dates }}</div>
+      </div>
+      {% if edu.highlights %}
+      <div class="edu-highlights">{{ edu.highlights }}</div>
+      {% endif %}
+    </div>
+    {% endfor %}
+    <div class="languages"><strong>Languages:</strong> {{ languages | join('  |  ') }}</div>
+  </section>
+</body>
+</html>

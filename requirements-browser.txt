@@ -1,0 +1,4 @@
+# Optional Phase 2 dependencies (Playwright Form Copilot & gspread Service Account sync)
+playwright>=1.45.0
+gspread>=6.0.0
+google-auth>=2.29.0
