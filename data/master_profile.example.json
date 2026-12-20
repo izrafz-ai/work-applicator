@@ -133,6 +133,16 @@
       ]
     },
     {
+      "id": "clauseguard",
+      "title": "ClauseGuard — Confidential-First AI Contract Reviewer & Local PDF Toolkit",
+      "stack": "Next.js, FastAPI, Python, Gemini API, PyMuPDF, Pydantic, AES-256-GCM | github.com/izrafz-ai/clauseguard",
+      "dates": "Dec 2026",
+      "bullets": [
+        "Built a privacy-first AI vendor contract reviewer (Malaysia PDPA 2024 readiness) with 3 data-handling modes: air-gapped Local-Only regex/rules, Redacted Cloud AI (deterministic PII/MyKad/NRIC/tax/bank masking before Gemini calls with local re-hydration), and opt-in Direct Cloud AI.",
+        "Engineered a fully local PyMuPDF toolkit featuring permanent byte-level redaction, DOCX/image conversion, JS/OpenAction threat stripping, AES-256-GCM vault encryption, <UNTRUSTED_CONTRACT> prompt-injection isolation, v1-vs-v2 diffs, and a tamper-evident SHA-256 hash-chained audit log."
+      ]
+    },
+    {
       "id": "clipagent",
       "title": "ClipAgent — Full-Stack Local AI Video-Clipping Studio",
       "stack": "Next.js, FastAPI, Python, Gemini API, faster-whisper, FFmpeg, OpenCV | github.com/izrafz-ai/clipagent",
@@ -186,30 +196,32 @@
   "tracks": {
     "1. AI Automation & Workflow Engineer": {
       "headline": "AI Automation & Applied AI Engineer  |  Python, FastAPI, Hybrid RAG, Multimodal LLMs & Docker",
-      "summary": "AI automation and applied AI builder holding a BSc (Hons.) in Actuarial Science with nearly 3 years of fintech operations experience at CapBay. Engineered production JavaScript and Google Apps Script pipelines across Gmail, Sheets, Docs, and Drive that cut a 4–6 hour P2P disbursement workflow to 15–60 minutes and reduced manual errors by ~80%. Ships end-to-end Python/FastAPI AI systems spanning multimodal LLM extraction, Hybrid Policy RAG, deterministic guardrails, Dockerized HITL review apps, and Next.js interfaces.",
+      "summary": "AI automation and applied AI builder holding a BSc (Hons.) in Actuarial Science with nearly 3 years of fintech operations experience at CapBay. Engineered production JavaScript and Google Apps Script pipelines across Gmail, Sheets, Docs, and Drive that cut a 4–6 hour P2P disbursement workflow to 15–60 minutes and reduced manual errors by ~80%. Ships end-to-end Python/FastAPI AI systems spanning multimodal LLM extraction, Hybrid Policy RAG, confidential PII-redacted contract review, deterministic guardrails, Dockerized HITL apps, and Next.js interfaces.",
       "skills": [
-        "Applied AI & LLMs: Multimodal LLM Extraction (Gemini API), Hybrid RAG (BM25 + Embeddings + RRF), Structured JSON Outputs (Pydantic), Guardrails, Golden Evals, Model Failover, Prompt Engineering",
-        "Backend, Automation & APIs: Python, FastAPI, JavaScript, Google Apps Script, REST APIs, Webhooks, Playwright, Docker, Docker Compose, Google Workspace APIs (Gmail, Sheets, Docs, Drive)",
+        "Applied AI & LLMs: Multimodal LLM Extraction (Gemini API), Hybrid RAG (BM25 + Embeddings + RRF), Structured JSON Outputs (Pydantic), PII Masking, Prompt-Injection Defense, Guardrails, Golden Evals, Model Failover",
+        "Backend, Automation & APIs: Python, FastAPI, JavaScript, Google Apps Script, REST APIs, Webhooks, Playwright, Docker, Docker Compose, PyMuPDF, AES-256-GCM, Google Workspace APIs (Gmail, Sheets, Docs, Drive)",
         "Full-Stack, Media & Tools: Next.js, React, Vite, Electron, FFmpeg, faster-whisper, OpenCV (YuNet ONNX), Jira, Git/GitHub, Excel, Claude, OpenAI Codex",
-        "Domain & Reliability: Fintech & P2P Lending Operations, Credit & KYC Due Diligence (CTOS, CCRIS, SSM), HITL Review Workflows, Audit Logging, Deduplication, Control Testing"
+        "Domain & Reliability: Fintech & P2P Lending Operations, PDPA 2024 Readiness, Credit & KYC Due Diligence (CTOS, CCRIS, SSM), HITL Review Workflows, Audit Logging, Deduplication, Control Testing"
       ],
       "default_project_ids": [
         "ledgergate",
+        "clauseguard",
         "clipagent",
         "work_applicator"
       ]
     },
     "2. Applied AI & Junior AI Engineer": {
       "headline": "Applied AI & Automation Engineer  |  Python, FastAPI, Hybrid RAG, Multimodal LLMs & Next.js",
-      "summary": "Applied AI and automation engineer holding a BSc (Hons.) in Actuarial Science with nearly 3 years of fintech operations experience at CapBay. Built production JavaScript/Apps Script automation systems reducing a 4–6 hour workflow to 15–60 minutes (~80% error reduction) alongside open-source Python, FastAPI, Next.js, and Docker AI systems. Specializes in multimodal LLM structured outputs, Hybrid RAG (BM25 + embeddings), deterministic guardrails, model failover, and evaluation harnesses.",
+      "summary": "Applied AI and automation engineer holding a BSc (Hons.) in Actuarial Science with nearly 3 years of fintech operations experience at CapBay. Built production JavaScript/Apps Script automation systems reducing a 4–6 hour workflow to 15–60 minutes (~80% error reduction) alongside open-source Python, FastAPI, Next.js, and Docker AI systems. Specializes in multimodal LLM structured outputs, Hybrid RAG (BM25 + embeddings), privacy-first PII masking & redaction, deterministic guardrails, model failover, and evaluation harnesses.",
       "skills": [
-        "Applied AI & Systems: Multimodal LLM Pipelines (Gemini API), Hybrid RAG (BM25 + Embeddings + RRF), Structured Outputs (Pydantic), Deterministic Guardrails, Golden Eval Suites, Model Failover, Agentic Workflows",
-        "Languages & Backend: Python, FastAPI, JavaScript, Google Apps Script, REST APIs, Webhooks, JSON, Docker, Docker Compose, Playwright",
+        "Applied AI & Systems: Multimodal LLM Pipelines (Gemini API), Hybrid RAG (BM25 + Embeddings + RRF), Structured Outputs (Pydantic), PII Masking, Prompt-Injection Defense, Deterministic Guardrails, Golden Evals, Model Failover",
+        "Languages & Backend: Python, FastAPI, JavaScript, Google Apps Script, REST APIs, Webhooks, JSON, Docker, Docker Compose, Playwright, PyMuPDF, AES-256-GCM",
         "Full-Stack & Multimodal: Next.js, React, Vite, Electron, FFmpeg, faster-whisper (Speech-to-Text), OpenCV (YuNet ONNX Face/Speaker Tracking), Tkinter",
-        "Quantitative & Fintech: Actuarial Science (Statistical Modeling, Probability, Financial Mathematics), Credit Risk & KYC Due Diligence, HITL Approval Systems, Audit Logging, Control Testing"
+        "Quantitative & Domain: Actuarial Science (Statistical Modeling, Probability, Financial Mathematics), PDPA 2024 Readiness, Credit Risk & KYC Due Diligence, HITL Approval Systems, Audit Logging, Control Testing"
       ],
       "default_project_ids": [
         "ledgergate",
+        "clauseguard",
         "clipagent",
         "work_applicator"
       ]

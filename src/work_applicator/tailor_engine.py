@@ -131,6 +131,14 @@ KNOWN_VERIFIED_KEYWORDS = [
     "faster-whisper",
     "evals",
     "model failover",
+    "pymupdf",
+    "pii masking",
+    "redaction",
+    "pdpa",
+    "aes-256",
+    "contract review",
+    "prompt-injection",
+    "encryption",
 ]
 
 KNOWN_GAP_KEYWORDS = [
@@ -346,15 +354,17 @@ def _tailor_offline_deterministic(
     else:
         verdict = "SKIP"
 
-    # Dynamically prioritize the 3 most relevant verified projects based on JD keywords
+    # Dynamically prioritize the top 3-4 most relevant verified projects based on JD keywords
     project_map = {p["id"]: p for p in master_profile["verified_projects"]}
     ordered_pids = list(track_cfg["default_project_ids"])
-    if any(k in jd_lower for k in ("agentic", "guardrail", "harness", "self-correction", "structured output")):
-        ordered_pids = ["ledgergate", "work_applicator", "clipagent"]
+    if any(k in jd_lower for k in ("privacy", "pdpa", "security", "compliance", "contract", "legal", "redaction", "pii")):
+        ordered_pids = ["clauseguard", "ledgergate", "work_applicator", "clipagent"]
+    elif any(k in jd_lower for k in ("agentic", "guardrail", "harness", "self-correction", "structured output")):
+        ordered_pids = ["ledgergate", "clauseguard", "work_applicator", "clipagent"]
     elif any(k in jd_lower for k in ("document", "intake", "workflow", "process automation", "fintech", "rag")):
-        ordered_pids = ["ledgergate", "work_applicator", "clipagent"]
+        ordered_pids = ["ledgergate", "clauseguard", "work_applicator", "clipagent"]
     elif any(k in jd_lower for k in ("video", "audio", "multimodal", "next.js", "opencv", "whisper", "ffmpeg")):
-        ordered_pids = ["clipagent", "ledgergate", "work_applicator"]
+        ordered_pids = ["clipagent", "clauseguard", "ledgergate", "work_applicator"]
     chosen_projects = [
         ProjectItem(
             title=project_map[pid]["title"],
@@ -427,8 +437,8 @@ def _tailor_offline_deterministic(
         ),
         proof_points=[
             "Production Workflow Automation: Engineered automated intake, dynamic parsing, deduplication, and audit logging across Gmail, Sheets, Docs, and Drive at CapBay (cutting a 4–6 hour cycle to 15–60 minutes and reducing manual errors by ~80%).",
-            "Multimodal AI, Hybrid RAG & Eval Systems: Shipped LedgerGate (Gemini multimodal extraction, BM25 + embeddings Policy RAG, Dockerized HITL FastAPI inbox, 14/14 golden evals) and Work Applicator v3.0 (guardrailed LLM pipeline).",
-            "Full-Stack AI Media & Fintech Rigor: Built ClipAgent (Next.js, FastAPI, faster-whisper, FFmpeg, OpenCV active-speaker crop) backed by a BSc (Hons.) in Actuarial Science and credit risk/KYC control-testing experience.",
+            "Multimodal AI, Hybrid RAG & Privacy-First Systems: Shipped LedgerGate (Gemini multimodal extraction, BM25 + embeddings Policy RAG, Dockerized HITL inbox, 14/14 golden evals) and ClauseGuard (PDPA 2024 contract review, deterministic PII masking, local PyMuPDF redaction, AES-256-GCM vault).",
+            "Full-Stack AI & Guardrailed Agents: Built ClipAgent (Next.js, FastAPI, faster-whisper, FFmpeg, OpenCV active-speaker crop) and Work Applicator v3.0 (guardrailed structured-output pipeline).",
         ],
         closing_paragraph=(
             f"I thrive in structured, high-ownership environments where practical engineering and measurable "
