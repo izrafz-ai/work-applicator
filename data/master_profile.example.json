@@ -65,6 +65,9 @@
       "4 operational databases",
       "3 years",
       "nearly 3 years",
+      "14/14",
+      "14 golden eval",
+      "2,376 ms",
       "v2.2",
       "v3.0",
       "v4.60",
@@ -120,13 +123,33 @@
   ],
   "verified_projects": [
     {
+      "id": "ledgergate",
+      "title": "LedgerGate — Multimodal AI Finance Intake & Policy RAG Engine",
+      "stack": "Python, FastAPI, Gemini API, Pydantic, Hybrid RAG (BM25 + Embeddings), Docker | github.com/izrafz-ai/ledgergate",
+      "dates": "Dec 2026",
+      "bullets": [
+        "Built a hybrid AI + deterministic document intake system ingesting PDFs, receipt photos, .eml packets, and webhooks via Gemini multimodal structured outputs with verbatim evidence quotes and automatic 503/429 model failover.",
+        "Implemented Python Decimal reconciliation, SHA-256 deduplication, clause-cited Policy RAG (BM25 + Gemini embeddings + RRF), a Dockerized FastAPI HITL review inbox, PDF approval memos, and an immutable audit ledger passing 14/14 golden eval cases."
+      ]
+    },
+    {
+      "id": "clipagent",
+      "title": "ClipAgent — Full-Stack Local AI Video-Clipping Studio",
+      "stack": "Next.js, FastAPI, Python, Gemini API, faster-whisper, FFmpeg, OpenCV | github.com/izrafz-ai/clipagent",
+      "dates": "Dec 2026",
+      "bullets": [
+        "Engineered a full-stack local AI video studio combining yt-dlp ingest, faster-whisper word-level transcription, FFmpeg audio/scene analysis, and Gemini clip scoring with automatic model failover and heuristic fallback.",
+        "Built an asynchronous Python render worker with OpenCV YuNet ONNX active-speaker smart cropping, animated ASS/SRT captions (Hormozi/Minimal/Karaoke), HTTP Range preview, and a Next.js 9:16 clip editor."
+      ]
+    },
+    {
       "id": "work_applicator",
       "title": "Work Applicator v3.0 — Guardrailed LLM Application Pipeline",
-      "stack": "Python, Gemini API, Pydantic, Playwright, Google Sheets API",
+      "stack": "Python, Gemini API, Pydantic, Playwright, Google Sheets API | github.com/izrafz-ai/work-applicator",
       "dates": "Dec 2026",
       "bullets": [
         "Engineered an LLM-powered job application workflow using Python, Gemini structured JSON outputs, and Pydantic schemas to extract JDs, score role fit, and tailor CVs strictly from a verified knowledge base.",
-        "Implemented a deterministic zero-hallucination guardrail validator with automatic self-correction retries, headless Chrome ATS PDF rendering, and Google Sheets upsert tracking."
+        "Implemented a deterministic zero-hallucination guardrail validator with automatic self-correction retries, headless Chrome 1-page ATS PDF rendering, Batch Mode filtering, and Google Sheets upsert tracking."
       ]
     },
     {
@@ -162,33 +185,33 @@
   ],
   "tracks": {
     "1. AI Automation & Workflow Engineer": {
-      "headline": "AI Automation & Workflow Engineer  |  Python, JavaScript, Workspace APIs & LLM Workflows",
-      "summary": "Automation and workflow builder holding a BSc (Hons.) in Actuarial Science with nearly 3 years of experience in financial services operations at CapBay. Engineered production JavaScript and Google Apps Script pipelines across Gmail, Sheets, Docs, and Drive that cut a 4–6 hour disbursement workflow down to 15–60 minutes and reduced manual errors by ~80%. Focused on building reliable LLM-assisted automation systems, Python/FastAPI tools, and intelligent operational workflows.",
+      "headline": "AI Automation & Applied AI Engineer  |  Python, FastAPI, Hybrid RAG, Multimodal LLMs & Docker",
+      "summary": "AI automation and applied AI builder holding a BSc (Hons.) in Actuarial Science with nearly 3 years of fintech operations experience at CapBay. Engineered production JavaScript and Google Apps Script pipelines across Gmail, Sheets, Docs, and Drive that cut a 4–6 hour P2P disbursement workflow to 15–60 minutes and reduced manual errors by ~80%. Ships end-to-end Python/FastAPI AI systems spanning multimodal LLM extraction, Hybrid Policy RAG, deterministic guardrails, Dockerized HITL review apps, and Next.js interfaces.",
       "skills": [
-        "AI & Workflow Automation: Generative AI Workflows, Prompt Engineering, Structured Data Parsing, Document Automation, Audit Logging, Exception Handling, Duplicate Prevention",
-        "Languages & APIs: Python, FastAPI, JavaScript, Google Apps Script, REST APIs, JSON, Google Workspace APIs (Gmail, Sheets, Docs, Drive), Web Data Parsing",
-        "App Development & Tools: React, Vite, Electron, Tkinter, VS Code, Jira, Gemini, Claude, OpenAI Codex, Excel, Google Analytics",
-        "Domain & Operations: Financial Services & Fintech Operations, P2P Lending Disbursements, Credit & KYC Due Diligence (CTOS, CCRIS, SSM), Control Testing"
+        "Applied AI & LLMs: Multimodal LLM Extraction (Gemini API), Hybrid RAG (BM25 + Embeddings + RRF), Structured JSON Outputs (Pydantic), Guardrails, Golden Evals, Model Failover, Prompt Engineering",
+        "Backend, Automation & APIs: Python, FastAPI, JavaScript, Google Apps Script, REST APIs, Webhooks, Playwright, Docker, Docker Compose, Google Workspace APIs (Gmail, Sheets, Docs, Drive)",
+        "Full-Stack, Media & Tools: Next.js, React, Vite, Electron, FFmpeg, faster-whisper, OpenCV (YuNet ONNX), Jira, Git/GitHub, Excel, Claude, OpenAI Codex",
+        "Domain & Reliability: Fintech & P2P Lending Operations, Credit & KYC Due Diligence (CTOS, CCRIS, SSM), HITL Review Workflows, Audit Logging, Deduplication, Control Testing"
       ],
       "default_project_ids": [
-        "work_applicator",
-        "job_hunting_engine",
-        "vantage_app"
+        "ledgergate",
+        "clipagent",
+        "work_applicator"
       ]
     },
     "2. Applied AI & Junior AI Engineer": {
-      "headline": "Applied AI & Automation Engineer  |  Python, FastAPI, JavaScript & LLM Applications",
-      "summary": "Applied AI builder and automation developer holding a BSc (Hons.) in Actuarial Science with nearly 3 years of fintech operations experience at CapBay. Built production JavaScript/Apps Script automation systems reducing a 4–6 hour workflow to 15–60 minutes (~80% error reduction) alongside hands-on Python/FastAPI, React/Electron, and AI-assisted applications. Focused on shipping structured LLM pipelines, tool-calling workflows, and production business software.",
+      "headline": "Applied AI & Automation Engineer  |  Python, FastAPI, Hybrid RAG, Multimodal LLMs & Next.js",
+      "summary": "Applied AI and automation engineer holding a BSc (Hons.) in Actuarial Science with nearly 3 years of fintech operations experience at CapBay. Built production JavaScript/Apps Script automation systems reducing a 4–6 hour workflow to 15–60 minutes (~80% error reduction) alongside open-source Python, FastAPI, Next.js, and Docker AI systems. Specializes in multimodal LLM structured outputs, Hybrid RAG (BM25 + embeddings), deterministic guardrails, model failover, and evaluation harnesses.",
       "skills": [
-        "Applied AI & LLMs: Generative AI Workflows, Prompt Engineering, Structured Text Parsing, AI-Assisted Development (Gemini, Claude, OpenAI Codex), Agentic Workflow Design",
-        "Programming & APIs: Python, FastAPI, JavaScript, Google Apps Script, REST APIs, JSON, Web Data Parsing, Tkinter, React, Vite, Electron",
-        "Systems & Reliability: End-to-End Pipeline Automation, Duplicate Prevention, Schema/ID Normalization, Exception Handling, Audit Logging, Control Testing",
-        "Quantitative & Domain: Actuarial Science (Statistical Modeling, Probability, Financial Mathematics), Fintech Credit Operations, Risk & KYC Due Diligence, Algorithmic Indicator Scripting (MQL5, Pine Script)"
+        "Applied AI & Systems: Multimodal LLM Pipelines (Gemini API), Hybrid RAG (BM25 + Embeddings + RRF), Structured Outputs (Pydantic), Deterministic Guardrails, Golden Eval Suites, Model Failover, Agentic Workflows",
+        "Languages & Backend: Python, FastAPI, JavaScript, Google Apps Script, REST APIs, Webhooks, JSON, Docker, Docker Compose, Playwright",
+        "Full-Stack & Multimodal: Next.js, React, Vite, Electron, FFmpeg, faster-whisper (Speech-to-Text), OpenCV (YuNet ONNX Face/Speaker Tracking), Tkinter",
+        "Quantitative & Fintech: Actuarial Science (Statistical Modeling, Probability, Financial Mathematics), Credit Risk & KYC Due Diligence, HITL Approval Systems, Audit Logging, Control Testing"
       ],
       "default_project_ids": [
-        "work_applicator",
-        "vantage_app",
-        "job_hunting_engine"
+        "ledgergate",
+        "clipagent",
+        "work_applicator"
       ]
     }
   }

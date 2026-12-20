@@ -43,6 +43,7 @@ ABSOLUTE ZERO-HALLUCINATION RULES (VIOLATION = AUTOMATIC REJECTION):
    - "4–6 hour" manual workflow cut to "15–60 minutes"
    - "~80%" / "80%" reduction in manual operational errors
    - "4 operational databases" synced to master production database
+   - "14/14 golden eval cases" on LedgerGate multimodal intake evaluation suite
    - "nearly 3 years" of fintech experience at CapBay
 3. IMMUTABLE EMPLOYMENT HISTORY — copy employer names and dates verbatim:
    - Role 1: Credit Data Executive | CapBay | Kuala Lumpur, Malaysia | Sep 2023 - May 2026
@@ -111,6 +112,25 @@ KNOWN_VERIFIED_KEYWORDS = [
     "openai",
     "vibe coding",
     "github",
+    "rag",
+    "hybrid rag",
+    "embeddings",
+    "bm25",
+    "multimodal",
+    "docker",
+    "docker compose",
+    "webhooks",
+    "webhook",
+    "hitl",
+    "human-in-the-loop",
+    "next.js",
+    "nextjs",
+    "opencv",
+    "ffmpeg",
+    "whisper",
+    "faster-whisper",
+    "evals",
+    "model failover",
 ]
 
 KNOWN_GAP_KEYWORDS = [
@@ -123,7 +143,6 @@ KNOWN_GAP_KEYWORDS = [
     "pytorch",
     "tensorflow",
     "kubernetes",
-    "docker",
     "spark",
     "airflow",
     "dbt",
@@ -134,7 +153,6 @@ KNOWN_GAP_KEYWORDS = [
     "langchain",
     "langgraph",
     "langsmith",
-    "rag",
     "vector database",
     "redis",
     "mlops",
@@ -332,9 +350,11 @@ def _tailor_offline_deterministic(
     project_map = {p["id"]: p for p in master_profile["verified_projects"]}
     ordered_pids = list(track_cfg["default_project_ids"])
     if any(k in jd_lower for k in ("agentic", "guardrail", "harness", "self-correction", "structured output")):
-        ordered_pids = ["work_applicator", "vantage_app", "job_hunting_engine"]
-    elif any(k in jd_lower for k in ("document", "intake", "workflow", "process automation", "fintech")):
-        ordered_pids = ["work_applicator", "job_hunting_engine", "vantage_app"]
+        ordered_pids = ["ledgergate", "work_applicator", "clipagent"]
+    elif any(k in jd_lower for k in ("document", "intake", "workflow", "process automation", "fintech", "rag")):
+        ordered_pids = ["ledgergate", "work_applicator", "clipagent"]
+    elif any(k in jd_lower for k in ("video", "audio", "multimodal", "next.js", "opencv", "whisper", "ffmpeg")):
+        ordered_pids = ["clipagent", "ledgergate", "work_applicator"]
     chosen_projects = [
         ProjectItem(
             title=project_map[pid]["title"],
@@ -406,9 +426,9 @@ def _tailor_offline_deterministic(
             f"the {job.job_title} position:"
         ),
         proof_points=[
-            "Production Workflow Automation: Engineered automated intake, dynamic parsing, deduplication, and audit logging across Gmail, Sheets, Docs, and Drive (cutting a 4–6 hour cycle to 15–60 minutes and reducing manual errors by ~80%).",
-            "Python, FastAPI & LLM Pipelines: Built a guardrailed Gemini application agent (Python, Pydantic, Playwright) alongside a real-time FastAPI market and economic calendar service (vantage_app.py).",
-            "Multi-System & Fintech Rigor: Synchronized 4 operational databases into production at CapBay backed by a BSc (Hons.) in Actuarial Science and real credit risk/KYC control-testing experience.",
+            "Production Workflow Automation: Engineered automated intake, dynamic parsing, deduplication, and audit logging across Gmail, Sheets, Docs, and Drive at CapBay (cutting a 4–6 hour cycle to 15–60 minutes and reducing manual errors by ~80%).",
+            "Multimodal AI, Hybrid RAG & Eval Systems: Shipped LedgerGate (Gemini multimodal extraction, BM25 + embeddings Policy RAG, Dockerized HITL FastAPI inbox, 14/14 golden evals) and Work Applicator v3.0 (guardrailed LLM pipeline).",
+            "Full-Stack AI Media & Fintech Rigor: Built ClipAgent (Next.js, FastAPI, faster-whisper, FFmpeg, OpenCV active-speaker crop) backed by a BSc (Hons.) in Actuarial Science and credit risk/KYC control-testing experience.",
         ],
         closing_paragraph=(
             f"I thrive in structured, high-ownership environments where practical engineering and measurable "
